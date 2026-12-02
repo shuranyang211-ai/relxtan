@@ -1,2 +1,2 @@
-RELXTAN retail website
-Upload index.html and privacy.html to the published GitHub Pages directory. Replace matching files. Back up legacy pages and remove obsolete published pages only if they no longer reflect actual business. Confirm company name, brand ownership, contact email and product categories before publishing. The privacy notice covers this static website only.
+RELXTAN V4 — Retail product showcase
+Upload index.html and privacy.html to the existing GitHub Pages publishing directory. Replace existing files with the same names. Do not upload the ZIP itself. The catalog links to 11 verified ASIN identifiers across seven product families. Product images use Amazon-hosted URLs; image availability may vary. No advertising tools or services are promoted.
